@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>התקנת WhatsApp</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: Arial, sans-serif;
+  background: #ECE5DD;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  direction: rtl;
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: 24px;
+  width: 320px;
+  max-width: 100%;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+  overflow: hidden;
+  text-align: center;
+}
+.header-green {
+  background: #075E54;
+  padding: 36px 24px 28px;
+}
+.logo-circle {
+  width: 86px; height: 86px;
+  background: white;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.app-title { color: white; font-size: 26px; font-weight: 900; }
+.app-sub { color: rgba(255,255,255,0.7); font-size: 13px; margin-top: 4px; }
+.body-pad { padding: 28px 24px; }
+.install-text { font-size: 18px; font-weight: 600; color: #111; line-height: 1.8; margin-bottom: 24px; }
+.name { color: #075E54; font-weight: 900; font-size: 20px; }
+.btn-green {
+  background: #25D366;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 16px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+.btn-green:hover { background: #128C7E; }
+.footer-txt { padding: 0 0 20px; font-size: 12px; color: #aaa; }
+.header-orange {
+  background: linear-gradient(135deg, #FF6B6B, #FF8E53);
+  padding: 36px 24px 24px;
+}
+.big-emoji { font-size: 68px; line-height: 1; }
+.joke-title { color: white; font-size: 28px; font-weight: 900; margin-top: 12px; }
+.joke-lines { font-size: 24px; font-weight: 800; color: #222; line-height: 2.3; padding: 28px 24px 16px; }
+.confetti { font-size: 28px; letter-spacing: 6px; padding-bottom: 24px; }
+.btn-back {
+  margin: 0 24px 24px;
+  background: #f0f0f0;
+  border: none;
+  border-radius: 50px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  width: calc(100% - 48px);
+  color: #555;
+  font-family: Arial, sans-serif;
+}
+.btn-back:hover { background: #ddd; }
+</style>
+</head>
+<body>
+
+<div id="s1" class="card">
+  <div class="header-green">
+    <div class="logo-circle">
+      <svg viewBox="0 0 58 58" width="54" height="54" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="29" cy="29" r="29" fill="#25D366"/>
+        <path fill="white" d="M29 10C18.5 10 10 18.5 10 29c0 3.35.88 6.57 2.55 9.39L10 48l9.89-2.51A19 19 0 0029 48c10.5 0 19-8.5 19-19S39.5 10 29 10zm0 34.8a15.8 15.8 0 01-8.07-2.22l-.58-.34-5.87 1.49 1.54-5.71-.38-.59A15.8 15.8 0 0113.2 29c0-8.72 7.09-15.8 15.8-15.8S44.8 20.28 44.8 29 37.71 44.8 29 44.8zm8.67-11.84c-.47-.24-2.81-1.38-3.24-1.54-.43-.16-.75-.24-1.07.24-.31.47-1.22 1.54-1.5 1.86-.28.31-.55.35-1.03.12-.47-.24-2-.74-3.81-2.35-1.41-1.25-2.36-2.8-2.64-3.28-.28-.47-.03-.73.21-.97.21-.21.47-.55.71-.83.24-.28.31-.47.47-.79.16-.31.08-.59-.04-.83-.12-.24-1.07-2.57-1.46-3.52-.38-.93-.77-.8-1.07-.82l-.91-.01c-.31 0-.83.12-1.26.59-.43.47-1.66 1.62-1.66 3.96s1.7 4.59 1.94 4.9c.24.32 3.35 5.11 8.11 7.17 1.13.49 2.02.78 2.71 1 1.14.36 2.17.31 2.99.19.91-.14 2.81-1.15 3.2-2.26.4-1.11.4-2.06.28-2.26-.12-.19-.44-.31-.91-.55z"/>
+      </svg>
+    </div>
+    <div class="app-title">WhatsApp</div>
+    <div class="app-sub">Messenger</div>
+  </div>
+  <div class="body-pad">
+    <p class="install-text">
+      להתקנת WhatsApp עבור הילדה<br>
+      <span class="name">נוגה שגיא</span><br>
+      לחצו כאן
+    </p>
+    <button class="btn-green" onclick="show2()">
+      &#11015; לחץ כאן להתקנה
+    </button>
+  </div>
+  <div class="footer-txt">גרסה 2.25.1 &middot; Android &amp; iOS</div>
+</div>
+
+<div id="s2" class="card" style="display:none;">
+  <div class="header-orange">
+    <div class="big-emoji">&#129315;</div>
+    <div class="joke-title">אחד באפריל!</div>
+  </div>
+  <div class="joke-lines">
+    <div>1 באפריל &#127881;</div>
+    <div>&#127807; נענע</div>
+    <div>&#127807; ננה</div>
+    <div>&#127820; בננה</div>
+  </div>
+  <div class="confetti">&#127882;&#127881;&#127882;&#127881;&#127882;</div>
+  <button class="btn-back" onclick="show1()">&#8592; חזור</button>
+</div>
+
+<script>
+function show2() {
+  document.getElementById('s1').style.display = 'none';
+  document.getElementById('s2').style.display = 'block';
+}
+function show1() {
+  document.getElementById('s2').style.display = 'none';
+  document.getElementById('s1').style.display = 'block';
+}
+</script>
+</body>
+</html>
